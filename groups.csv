@@ -1,0 +1,4 @@
+Group,Test incidents,Real attacks,Missed by rule,Missed by AI,False alarms rule,False alarms AI
+Mostly false alarms,57247,2636,1620,1253,421,529
+Mostly harmless alerts,92150,7411,2539,1190,521,1054
+Mostly real attacks,28855,21797,967,537,2180,1723
